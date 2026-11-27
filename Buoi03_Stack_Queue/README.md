@@ -1,4 +1,4 @@
-\# Buổi 03 – StackQueue
+# Buổi 03 – StackQueue
 
 
 
@@ -6,13 +6,13 @@ Họ tên: Chu Mạnh Phong · MSV: 10125241
 
 
 
-\## Bài đã làm
+## Bài đã làm
 
 Bài 1, 2, 3, 4 , 5
 
 
 
-\## Cách chạy
+## Cách chạy
 
 ```
 
@@ -22,7 +22,7 @@ dotnet run --project Buoi01\_DeQuy
 
 
 
-\## Kết quả chạy
+## Kết quả chạy
 
 ```
 
