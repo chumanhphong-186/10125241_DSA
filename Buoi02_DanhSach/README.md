@@ -1,6 +1,6 @@
 
 ````markdown
-# Buổi 02 – Đệ quy
+# Buổi 02 – Danh Sách
 
 Họ tên: Chu Mạnh Phong · MSV: 10125241
 
