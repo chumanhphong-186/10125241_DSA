@@ -1,17 +1,36 @@
-# 10125241_DSA
-Bai tap CTDL&amp;GT - Chu Manh Phong - 10125N.1
+﻿
+## Xác định input/output
+input : [5,2,4,1,6]
+output:[1,2,4,5,6]
+## Xác định giải thuật
+- Giải thuật : Selection sort
+## Viết mã giả
+- Mã giả :
+	 Lặp với i từ 0 đến n-2 
+		min <- i
+		lặp với j từ i +1 đến n-1
+			nếu a[j] < a[min] thì min <- j
+		nếu min != i thì
+		 đổi a[i] <- a[min]
+## Viết demo cho 1 array ít nhất 5 phần tử.
+- demo arr 5 pt : [5,2,4,1,6]
+## Viết mã chạy được chương trình
+- Mã :
+     for ( int i = 0 ; i < arr.Lenght-1;i++)
+	{
+		int min = arr[0];
+		for( int j = i +1;j< arr.Lenght;j++)
+		{
+			if (a[j] < min )
+				{ min = j; }
+		}
+		if ( min != i )
+		{ a[i] = min ;
+		  a[i] = a[j] ;
+		  a[j] = min ;
+		}
 
-# Bài tập CTDL&GT – 211131
-- Họ tên: Chu Mạnh Phong 
-- MSV: 10125241
-- Lớp: 10125N.1
+- 
+		
+	
 
-| Buổi | Nội dung | Thư mục | Trạng thái |
-|---|---|---|---|
-| 01 | Đệ quy | Buoi01_DeQuy | Đã nộp |
-| 02 | Danh sách | Buoi02_DanhSach | Đã nộp |
-| 03 | Stack và Queue | Buoi03_Stack_Queue | Đã nộp |
-| 04 | Cây | Buoi04_Cay | Chưa nộp |
-| 05 | Sắp xếp | Buoi05_SapXep | Chưa nộp |
-| 06 | Tìm kiếm | Buoi06_TimKiem | Chưa nộp |
-| BTL | Bài tập lớn | BaiTapLon | Chưa nộp |
